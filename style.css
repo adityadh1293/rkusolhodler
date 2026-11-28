@@ -460,3 +460,53 @@
       .wl-chip button { border: none; background: none; cursor: pointer; color: inherit; font: inherit; padding: 0; }
       .wl-chip .wl-go { font-weight: 600; }
       .wl-chip .wl-x { color: var(--ink-55); font-size: 15px; line-height: 1; padding: 0 4px; }
+
+      /* ——— Dashboard ———
+         Compact one-screen overview: 8 stat cards, then two panel
+         rows (tiers + validator, mini chart + top holders) and a
+         short latest-stakes table. Same brand variables as the rest
+         of the site; tight padding keeps scrolling to a minimum. */
+      .dash-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 18px; }
+      @media (min-width: 760px) { .dash-stats { grid-template-columns: repeat(4, 1fr); } }
+      .dash-card { border: 1px solid var(--ink-18); border-radius: 10px; background: var(--paper-raise); padding: 14px 16px 12px; }
+      .dash-card .lab { font-size: 11px; text-transform: uppercase; color: var(--ink-70); margin: 0 0 6px; }
+      .dash-card .val { font-family: "Geist Mono", ui-monospace, monospace; font-size: clamp(21px, 3.4vw, 28px); line-height: 1.1; font-variant-numeric: tabular-nums; }
+      .dash-card .val .unit { font-size: 0.45em; color: var(--ink-55); letter-spacing: 0.06em; }
+      .dash-card .sub { color: var(--ink-55); font-size: 12px; margin: 6px 0 0; }
+      .dash-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 10px; }
+      @media (min-width: 860px) { .dash-grid { grid-template-columns: 1fr 1fr; } }
+      .dash-panel { border: 1px solid var(--ink-18); border-radius: 10px; background: var(--paper-raise); padding: 14px 16px 12px; }
+      .dash-panel-wide { margin-top: 10px; }
+      .dash-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 14px; margin-bottom: 10px; }
+      .dash-panel-head h3 { font-size: 16px; font-weight: 600; margin: 0; letter-spacing: -0.01em; }
+      .dash-more { font-size: 11px; text-transform: uppercase; color: var(--chart); text-decoration: none; font-weight: 700; }
+      .dash-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+      .tierbar { display: flex; height: 22px; border-radius: 6px; overflow: hidden; border: 1px solid var(--ink-18); background: var(--ink-06); }
+      .tierbar .seg { height: 100%; min-width: 0; transition: width 0.6s ease; }
+      .tierbar .seg-plat { background: var(--chart); }
+      .tierbar .seg-gold { background: #C9A227; }
+      .tierbar .seg-hodl { background: var(--ink-35); }
+      .tierlegend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: 13px; }
+      .tierlegend .tl-item { display: inline-flex; align-items: center; gap: 7px; }
+      .tierlegend .tl-dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+      .tierlegend .tl-dot.plat { background: var(--chart); }
+      .tierlegend .tl-dot.gold { background: #C9A227; }
+      .tierlegend .tl-dot.hodl { background: var(--ink-35); }
+      .tierlegend .tl-num { font-family: "Geist Mono", ui-monospace, monospace; font-weight: 700; font-variant-numeric: tabular-nums; }
+      .tierlegend .tl-pct { color: var(--ink-55); font-size: 12px; }
+      .dash-valgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .dash-valstat .lab { font-size: 11px; text-transform: uppercase; color: var(--ink-70); margin: 0 0 6px; }
+      .dash-valstat .val { font-family: "Geist Mono", ui-monospace, monospace; font-size: clamp(19px, 3vw, 25px); line-height: 1.1; font-variant-numeric: tabular-nums; }
+      .dash-valstat .val .unit { font-size: 0.45em; color: var(--ink-55); letter-spacing: 0.06em; }
+      .dash-valsub { color: var(--ink-55); font-size: 12px; margin: 10px 0 0; }
+      .dash-chart svg { display: block; width: 100%; height: auto; }
+      .dash-top { border: 1px solid var(--ink-18); border-radius: 8px; overflow: hidden; }
+      .dash-top-row { display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center; padding: 8px 12px; border-top: 1px solid var(--ink-10); font-size: 13.5px; width: 100%; text-align: left; background: none; border-left: none; border-right: none; border-bottom: none; cursor: pointer; color: inherit; font: inherit; }
+      .dash-top-row:first-child { border-top: none; }
+      .dash-top-row:hover { background: var(--ink-06); }
+      .dash-top-row .r { font-weight: 700; font-variant-numeric: tabular-nums; }
+      .dash-top-row.top3 .r { color: var(--chart); }
+      .dash-top-row .a { overflow-wrap: anywhere; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+      .dash-top-row .b { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; }
+      .dash-feed { margin-top: 4px; }
+      .dash-feed td { padding: 7px 10px 7px 0; }

@@ -154,7 +154,7 @@
           footerLeft:"Community-made website — not official, not affiliated with Raiku.",
           chartAria:"Line chart of $rkuSOL total value locked in US dollars",
           statScore:"Total holder score", statScoreSub:"Every holder's balance-days combined (1 $rkuSOL = 1 point per day), from on-chain supply history. Grows live.", liveBadge:"Live",
-          navStats:"Stats", navWallet:"Checker", navLeaderboard:"Leaderboard", navChart:"Chart", navStakes:"Latest stakes", navValidator:"Validator blocks", navActivity:"Activity", navLoop:"Calculator & Guide", navYield:"Yield", navHow:"How to stake",
+          navDashboard:"Dashboard", navStats:"Stats", navWallet:"Checker", navLeaderboard:"Leaderboard", navChart:"Chart", navStakes:"Latest stakes", navValidator:"Validator blocks", navActivity:"Activity", navLoop:"Calculator & Guide", navYield:"Yield", navHow:"How to stake",
           lbTitle:"Holder leaderboard", lbTag:"Top holders",
           lbIntro:"Every $rkuSOL holder — rank by score (balance × days held) or by amount staked. Search any address to find its rank — click a row to check that wallet.",
           lbSearchPh:"Search an address…", lbRank:"Rank", lbHolder:"Holder", lbBal:"$rkuSOL", lbScore:"Score",
@@ -179,7 +179,16 @@
           loopCol:"Total collateral", loopDebt:"Borrowed debt", loopGross:"Gross yield / yr", loopCost:"Borrow cost / yr",
           loopSpreadPos:"Positive spread", loopSpreadNeg:"Negative spread",
           loopWarn:"Negative spread: the borrow APY is above the staking APY, so looping loses money at these inputs.",
-          loopNote:"Defaults: staking APY is the Sanctum snapshot shown above; borrow APY loads live from Kamino's main SOL market and stays editable. Leverage multiplies losses as well as gains and can be liquidated if $rkuSOL depegs or rates move."
+          loopNote:"Defaults: staking APY is the Sanctum snapshot shown above; borrow APY loads live from Kamino's main SOL market and stays editable. Leverage multiplies losses as well as gains and can be liquidated if $rkuSOL depegs or rates move.",
+          dashTitle:"Dashboard", dashTag:"Live overview",
+          dashIntro:"Everything about $rkuSOL at a glance — the pool, its holders, the Raiku validator and the latest activity, live from public on-chain sources.",
+          dashStakedSub:"SOL behind every $rkuSOL in circulation.",
+          dashSol:"SOL price", dashSolSub:"Live SOL/USD (Jupiter).",
+          dashTiers:"Holder tiers",
+          dashValidator:"Raiku validator", dashLeader:"Leader slots (epoch)", dashValStake:"Validator stake",
+          dashValSub:"Activated stake and leader slots of Raiku's validator this epoch, read live on-chain.",
+          dashChart:"TVL · last 30 days", dashTop:"Top holders", dashStakes:"Latest stakes",
+          dashViewLb:"Full leaderboard →", dashViewAct:"All activity →"
         },
         id: {
           snapBadge:"Cuplikan · 25 Nov 2026", footerSnap:"CUPLIKAN · 25 NOV 2026 · 23:36 WIB (UTC+7)",
@@ -229,7 +238,7 @@
           footerLeft:"Website buatan komunitas — bukan resmi, tidak berafiliasi dengan Raiku.",
           chartAria:"Grafik garis total nilai terkunci $rkuSOL dalam dolar AS",
           statScore:"Total skor holder", statScoreSub:"Gabungan saldo-harian semua holder (1 $rkuSOL = 1 poin per hari), dari riwayat suplai on-chain. Bertambah live.", liveBadge:"Live",
-          navStats:"Statistik", navWallet:"Checker", navLeaderboard:"Peringkat", navChart:"Grafik", navStakes:"Stake terbaru", navValidator:"Blok validator", navActivity:"Aktivitas", navLoop:"Kalkulator & Panduan", navYield:"Yield", navHow:"Cara stake",
+          navDashboard:"Dashboard", navStats:"Statistik", navWallet:"Checker", navLeaderboard:"Peringkat", navChart:"Grafik", navStakes:"Stake terbaru", navValidator:"Blok validator", navActivity:"Aktivitas", navLoop:"Kalkulator & Panduan", navYield:"Yield", navHow:"Cara stake",
           lbTitle:"Peringkat holder", lbTag:"Holder teratas",
           lbIntro:"Semua holder $rkuSOL — urutkan berdasarkan skor (saldo × hari dipegang) atau berdasarkan jumlah staking. Cari alamat apa pun untuk melihat peringkatnya — klik barisnya untuk mengecek dompet itu.",
           lbSearchPh:"Cari alamat…", lbRank:"Peringkat", lbHolder:"Holder", lbBal:"$rkuSOL", lbScore:"Skor",
@@ -254,7 +263,16 @@
           loopCol:"Total kolateral", loopDebt:"Utang pinjaman", loopGross:"Yield kotor / thn", loopCost:"Biaya pinjam / thn",
           loopSpreadPos:"Spread positif", loopSpreadNeg:"Spread negatif",
           loopWarn:"Spread negatif: APY pinjam di atas APY staking, jadi looping merugi pada input ini.",
-          loopNote:"Default: APY staking adalah snapshot Sanctum di atas; APY pinjam dimuat live dari pasar SOL utama Kamino dan tetap bisa diubah. Leverage melipatgandakan kerugian juga dan bisa terlikuidasi bila $rkuSOL depeg atau suku bunga bergerak."
+          loopNote:"Default: APY staking adalah snapshot Sanctum di atas; APY pinjam dimuat live dari pasar SOL utama Kamino dan tetap bisa diubah. Leverage melipatgandakan kerugian juga dan bisa terlikuidasi bila $rkuSOL depeg atau suku bunga bergerak.",
+          dashTitle:"Dashboard", dashTag:"Ringkasan live",
+          dashIntro:"Semua tentang $rkuSOL dalam sekali lihat — pool-nya, para holder-nya, validator Raiku, dan aktivitas terbaru, live dari sumber on-chain publik.",
+          dashStakedSub:"SOL di belakang setiap $rkuSOL yang beredar.",
+          dashSol:"Harga SOL", dashSolSub:"SOL/USD live (Jupiter).",
+          dashTiers:"Tier holder",
+          dashValidator:"Validator Raiku", dashLeader:"Slot leader (epoch)", dashValStake:"Stake validator",
+          dashValSub:"Stake teraktivasi dan slot leader validator Raiku pada epoch ini, dibaca live on-chain.",
+          dashChart:"TVL · 30 hari terakhir", dashTop:"Holder teratas", dashStakes:"Stake terbaru",
+          dashViewLb:"Peringkat lengkap →", dashViewAct:"Semua aktivitas →"
         },
         hi: {
           snapBadge:"स्नैपशॉट · 25 नवंबर 2026", footerSnap:"स्नैपशॉट · 25 नवंबर 2026 · 23:36 WIB (UTC+7)",
@@ -4866,6 +4884,7 @@
         var athFillEl = document.getElementById("athFill");
         if (athFillEl) athFillEl.style.width = pct.toFixed(1) + "%";
         renderScore();
+        renderDashboard();
       }
 
       function renderChart() {
@@ -4942,6 +4961,7 @@
         renderChart();
         applyWalletLang();
         lbRefresh();
+        if (dashLbView) { drawDashTiers(); drawDashTop(); }
         if (document.getElementById("loopCap")) updateLoopCalc();
       }
 
@@ -7760,6 +7780,206 @@
       }
       if (document.getElementById("lbRows")) renderLeaderboard();
 
+      /* ——— Dashboard ———
+         One-screen live overview. Headline numbers reuse the same
+         SNAP state as every other page (filled by fetchLive);
+         holder tiers + top holders come from the leaderboard
+         snapshot, then refresh from current on-chain balances
+         exactly like the leaderboard's live tiers. */
+      function renderDashboard() {
+        if (!document.getElementById("dashStats")) return;
+        var rate = SNAP.stakedSOL / SNAP.supply;
+        var price = rkuPriceUSD(rate);
+        var tvlLive = (SNAP.solUSD && SNAP.stakedSOL) ? SNAP.stakedSOL * SNAP.solUSD : SNAP.tvlUSD;
+        var f2 = { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+        setTxt("dashTvl", fmtUSD(tvlLive));
+        setTxt("dashStaked", fmtInt(Math.round(SNAP.stakedSOL)));
+        setTxt("dashHolders", fmtInt(SNAP.holders));
+        setTxt("dashSupply", fmtInt(SNAP.supply));
+        setTxt("dashSol", SNAP.solUSD ? "$" + nf(f2).format(SNAP.solUSD) : "—");
+        setTxt("dashPrice", "$" + nf(f2).format(price));
+        setTxt("dashApy", nf(f2).format(SNAP.apy) + "%");
+        setTxt("dashScore", SNAP.totalScore ? fmtInt(Math.round(scoreNow())) : "—");
+        var v = SNAP.validator;
+        setTxt("dashEpoch", v && typeof v.epoch === "number" ? fmtInt(v.epoch) : "—");
+        setTxt("dashLeader", v && typeof v.leaderSlots === "number" ? fmtInt(v.leaderSlots) : "—");
+        setTxt("dashValStake", v && typeof v.stakeSOL === "number" ? fmtInt(Math.round(v.stakeSOL)) : "—");
+        renderDashChart();
+      }
+      function renderDashChart() {
+        var box = document.getElementById("dashChart");
+        if (!box) return;
+        var data = TVL.slice(TVL.length - 31);
+        if (data.length < 2) return;
+        var W = 360, H = 118, padL = 4, padR = 4, padT = 16, padB = 16;
+        var iw = W - padL - padR, ih = H - padT - padB;
+        var min = Math.min.apply(null, data.map(function (d) { return d[1]; }));
+        var max = Math.max.apply(null, data.map(function (d) { return d[1]; }));
+        var span = (max - min) * 1.12 || 1;
+        min = min - (max - min) * 0.06;
+        function X(i) { return padL + (i / (data.length - 1)) * iw; }
+        function Y(v) { return padT + (1 - (v - min) / span) * ih; }
+        var line = "";
+        data.forEach(function (d, i) {
+          line += (i === 0 ? "M" : "L") + X(i).toFixed(1) + "," + Y(d[1]).toFixed(1) + " ";
+        });
+        var area = line + "L" + X(data.length - 1).toFixed(1) + "," + (padT + ih) + " L" + X(0).toFixed(1) + "," + (padT + ih) + " Z";
+        var lastV = data[data.length - 1][1];
+        box.innerHTML =
+          '<svg viewBox="0 0 ' + W + " " + H + '" role="presentation" aria-hidden="true">' +
+          '<path d="' + area + '" fill="var(--chart-fill)"/>' +
+          '<path d="' + line + '" fill="none" stroke="var(--chart)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>' +
+          '<circle cx="' + X(data.length - 1).toFixed(1) + '" cy="' + Y(lastV).toFixed(1) + '" r="3" fill="var(--chart)"/>' +
+          '<text class="chart-axis" x="' + padL + '" y="11">' + fmtUSDM(max) + "</text>" +
+          '<text class="chart-axis" x="' + (W - padR) + '" y="11" text-anchor="end">' + fmtUSDM(lastV) + "</text>" +
+          '<text class="chart-axis" x="' + padL + '" y="' + (H - 3) + '">' + fmtDate(data[0][0]) + "</text>" +
+          '<text class="chart-axis" x="' + (W - padR) + '" y="' + (H - 3) + '" text-anchor="end">' + fmtDate(data[data.length - 1][0]) + "</text>" +
+          "</svg>";
+        setTxt("dashChg30", fmtPct((lastV / data[0][1] - 1) * 100));
+      }
+      var dashLbView = null;
+      function dashApplyBalances(perOwner, live) {
+        var rows = [];
+        Object.keys(perOwner).forEach(function (addr) {
+          if (perOwner[addr] > 0) rows.push({ addr: addr, bal: perOwner[addr] });
+        });
+        if (!rows.length) return;
+        rows.sort(function (a, b) { return b.bal - a.bal; });
+        var tiers = { Platinum: 0, Gold: 0, Hodler: 0 };
+        rows.forEach(function (r) { var t = tierFor(r.bal); if (t) tiers[t]++; });
+        dashLbView = { rows: rows, tiers: tiers, total: rows.length, live: live, at: Date.now() };
+        drawDashTiers();
+        drawDashTop();
+      }
+      function drawDashTiers() {
+        var bar = document.getElementById("dashTierBar");
+        var legend = document.getElementById("dashTierLegend");
+        if (!bar || !legend || !dashLbView) return;
+        var total = dashLbView.total || 1;
+        var defs = [
+          ["Platinum", dashLbView.tiers.Platinum, "seg-plat", "plat"],
+          ["Gold", dashLbView.tiers.Gold, "seg-gold", "gold"],
+          ["Hodler", dashLbView.tiers.Hodler, "seg-hodl", "hodl"]
+        ];
+        bar.textContent = "";
+        legend.textContent = "";
+        var unit = dict().lbTierUnit || I18N.en.lbTierUnit;
+        defs.forEach(function (t) {
+          var pct = (t[1] / total) * 100;
+          var seg = document.createElement("div");
+          seg.className = "seg " + t[2];
+          seg.style.width = pct.toFixed(2) + "%";
+          bar.appendChild(seg);
+          var item = document.createElement("span");
+          item.className = "tl-item";
+          var dot = document.createElement("span"); dot.className = "tl-dot " + t[3];
+          var nm = document.createElement("span"); setTkText(nm, "$rkuSOL " + t[0]);
+          var num = document.createElement("span"); num.className = "tl-num"; num.textContent = fmtInt(t[1]);
+          var un = document.createElement("span"); un.className = "tl-pct";
+          un.textContent = unit + " · " + nf({ minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(pct) + "%";
+          item.appendChild(dot); item.appendChild(nm); item.appendChild(num); item.appendChild(un);
+          legend.appendChild(item);
+        });
+        var note = document.getElementById("dashTierNote");
+        if (note) {
+          if (dashLbView.live) {
+            var tm = new Date(dashLbView.at).toLocaleTimeString(LOCALES[curLang] || "en-US", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+            note.textContent = (dict().lbLiveNote || I18N.en.lbLiveNote).replace("{t}", tm);
+          } else {
+            note.textContent = dict().lbSnapNote || I18N.en.lbSnapNote;
+          }
+        }
+      }
+      function drawDashTop() {
+        var box = document.getElementById("dashTop");
+        if (!box || !dashLbView) return;
+        box.textContent = "";
+        dashLbView.rows.slice(0, 5).forEach(function (r, i) {
+          var row = document.createElement("button");
+          row.type = "button";
+          row.className = "dash-top-row" + (i < 3 ? " top3" : "");
+          var cRank = document.createElement("span"); cRank.className = "r"; cRank.textContent = "#" + (i + 1);
+          var cHold = document.createElement("span"); cHold.className = "a mono";
+          var addrTxt = document.createElement("span"); addrTxt.textContent = maskAddr(r.addr);
+          cHold.appendChild(addrTxt);
+          var tier = tierFor(r.bal);
+          if (tier) { var tp = document.createElement("span"); tp.className = "lb-tier"; tp.textContent = tier; cHold.appendChild(tp); }
+          var cBal = document.createElement("span"); cBal.className = "b";
+          cBal.textContent = nf({ maximumFractionDigits: r.bal < 1 ? 4 : 2 }).format(r.bal);
+          row.appendChild(cRank); row.appendChild(cHold); row.appendChild(cBal);
+          row.addEventListener("click", function () { checkAddressFromUi(r.addr, ""); });
+          box.appendChild(row);
+        });
+      }
+      var dashLiveBusy = false;
+      function dashLiveBalances() {
+        if (dashLiveBusy || !document.getElementById("dashTop")) return;
+        dashLiveBusy = true;
+        rpcCall("getProgramAccounts", [TOKEN_PROGRAM, {
+          encoding: "jsonParsed",
+          filters: [{ dataSize: 165 }, { memcmp: { offset: 0, bytes: RKU_MINT } }]
+        }], 30000).then(function (res) {
+          if (!Array.isArray(res)) throw new Error("shape");
+          var perOwner = {};
+          res.forEach(function (item) {
+            try {
+              var info = item.account.data.parsed.info;
+              var o = info.owner;
+              if (typeof o !== "string") return;
+              perOwner[o] = (perOwner[o] || 0) + tokenUiAmount(info.tokenAmount);
+            } catch (e) { /* skip unparsable account */ }
+          });
+          dashApplyBalances(perOwner, true);
+        }).catch(function () { /* keep snapshot counts */ }).then(function () { dashLiveBusy = false; });
+      }
+      function loadDashHolders() {
+        if (!document.getElementById("dashTop")) return;
+        loadLeaderboard().then(function (lb) {
+          if (!lb) return;
+          var per = {};
+          lb.owners.forEach(function (e) { if (e[2] > 0) per[e[0]] = e[2]; });
+          dashApplyBalances(per, false);
+          dashLiveBalances();
+        });
+      }
+      function fetchDashStakes() {
+        var body = document.getElementById("dashStakesBody");
+        if (!body) return;
+        var d = dict();
+        var status = document.getElementById("dashStakesStatus");
+        if (!body.children.length && status) status.textContent = d.stakesLoading || I18N.en.stakesLoading;
+        fetch("/.netlify/functions/stakes")
+          .then(function (r) { return r.json(); })
+          .then(function (j) {
+            var rows = (j && Array.isArray(j.stakes)) ? j.stakes.slice(0, 5) : [];
+            body.textContent = "";
+            if (!rows.length) { if (status) status.textContent = d.stakesEmpty || I18N.en.stakesEmpty; return; }
+            if (status) status.textContent = "";
+            rows.forEach(function (st) {
+              var tr = document.createElement("tr");
+              var typeTd = document.createElement("td");
+              var badge = document.createElement("span");
+              badge.className = "feed-badge" + (st.type === "STAKE" ? " stake" : "");
+              badge.textContent = st.type;
+              typeTd.appendChild(badge);
+              tr.appendChild(typeTd);
+              tr.appendChild(td(nf({ minimumFractionDigits: 2, maximumFractionDigits: 4 }).format(st.amount) + " $rkuSOL", "mono"));
+              tr.appendChild(td(st.wallet ? maskAddr(st.wallet) : "—", "mono"));
+              tr.appendChild(td(timeAgo(st.blockTime)));
+              var txTd = document.createElement("td");
+              var a = document.createElement("a");
+              a.href = "https://solscan.io/tx/" + st.sig;
+              a.target = "_blank";
+              a.rel = "noopener noreferrer";
+              a.textContent = "Solscan ↗";
+              txTd.appendChild(a);
+              tr.appendChild(txTd);
+              body.appendChild(tr);
+            });
+          })
+          .catch(function () { if (status) status.textContent = d.stakesEmpty || I18N.en.stakesEmpty; });
+      }
+
       /* Fallback rank by balance: one getProgramAccounts read of
          every $rkuSOL token account, aggregated per owner. Falls back
          further to the 20 largest accounts when the full read is
@@ -8386,9 +8606,10 @@
         return scoreAcc.acc;
       }
       function renderScore() {
+        var txt = SNAP.totalScore ? fmtInt(Math.round(scoreNow())) : "—";
         var el = document.getElementById("statScore");
-        if (!el) return;
-        el.textContent = SNAP.totalScore ? fmtInt(Math.round(scoreNow())) : "—";
+        if (el) el.textContent = txt;
+        setTxt("dashScore", txt);
       }
       function pad2(n) { return (n < 10 ? "0" : "") + n; }
       function fetchLive() {
@@ -8619,8 +8840,12 @@
       fetchLive();
       fetchStakes();
       fetchValidator();
+      fetchDashStakes();
+      loadDashHolders();
       initLoopCalc();
       setInterval(renderScore, 5000);
       setInterval(fetchLive, 60000);
       setInterval(fetchStakes, 60000);
       setInterval(fetchValidator, 60000);
+      setInterval(fetchDashStakes, 60000);
+      setInterval(dashLiveBalances, 60000);
