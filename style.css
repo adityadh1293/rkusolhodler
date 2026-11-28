@@ -90,6 +90,14 @@
          phone layouts are untouched. */
       @media (min-width: 1200px) { .wrap { max-width: 1240px; } }
       @media (min-width: 1700px) { .wrap { max-width: 1360px; } }
+      /* Wide desktop: stretch the leaderboard tier cards across the
+         full container (they otherwise cluster on the left) and give
+         the address search more room. Below 1200px nothing changes,
+         so the mobile layout is untouched. */
+      @media (min-width: 1200px) {
+        .lb-tierstat { flex: 1 1 0; }
+        .lb-tools input { max-width: 560px; }
+      }
       html { scroll-behavior: smooth; }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
       section, header.hero { scroll-margin-top: 66px; }
