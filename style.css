@@ -90,9 +90,9 @@
       .mainnav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: 1px solid var(--ink-18); margin-top: 14px; }
       .mainnav ul { display: flex; gap: 6px; list-style: none; margin: 0; padding: 9px 0; overflow-x: auto; scrollbar-width: none; }
       .mainnav ul::-webkit-scrollbar { display: none; }
-      .mainnav a { display: inline-block; padding: 7px 13px; border: 1px solid var(--ink-18); border-radius: 999px; font-family: "Geist Mono", ui-monospace, monospace; font-size: 12px; text-decoration: none; color: var(--ink); white-space: nowrap; }
-      .mainnav a:hover { background: var(--ink); color: var(--paper); }
-      .mainnav a.active { background: var(--ink); color: var(--paper); }
+      .mainnav a { display: inline-block; padding: 8px 15px; border: 1.5px solid var(--chart); border-radius: 999px; font-family: "Geist Mono", ui-monospace, monospace; font-size: 14px; font-weight: 700; text-decoration: none; color: var(--chart); white-space: nowrap; }
+      .mainnav a:hover { background: var(--chart); color: var(--paper); }
+      .mainnav a.active { background: var(--chart); color: var(--paper); }
 
       /* ——— Top rule bar ——— */
       .topbar {
