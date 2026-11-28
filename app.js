@@ -7913,7 +7913,7 @@
       }
       var dashLiveBusy = false;
       function dashLiveBalances() {
-        if (dashLiveBusy || !document.getElementById("dashTop")) return;
+        if (dashLiveBusy || !document.getElementById("dashTierBar")) return;
         dashLiveBusy = true;
         rpcCall("getProgramAccounts", [TOKEN_PROGRAM, {
           encoding: "jsonParsed",
@@ -7933,7 +7933,7 @@
         }).catch(function () { /* keep snapshot counts */ }).then(function () { dashLiveBusy = false; });
       }
       function loadDashHolders() {
-        if (!document.getElementById("dashTop")) return;
+        if (!document.getElementById("dashTierBar")) return;
         loadLeaderboard().then(function (lb) {
           if (!lb) return;
           var per = {};
