@@ -90,14 +90,6 @@
          phone layouts are untouched. */
       @media (min-width: 1200px) { .wrap { max-width: 1240px; } }
       @media (min-width: 1700px) { .wrap { max-width: 1360px; } }
-      /* Wide desktop: stretch the leaderboard tier cards across the
-         full container (they otherwise cluster on the left) and give
-         the address search more room. Below 1200px nothing changes,
-         so the mobile layout is untouched. */
-      @media (min-width: 1200px) {
-        .lb-tierstat { flex: 1 1 0; }
-        .lb-tools input { max-width: 560px; }
-      }
       html { scroll-behavior: smooth; }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
       section, header.hero { scroll-margin-top: 66px; }
@@ -450,6 +442,14 @@
       .lb-tierstat .ts-unit { font-size: 12px; color: var(--ink-55); }
       .lb-tiers-note { font-size: 11px; color: var(--ink-55); margin-top: 8px; }
       .lb-tools input { width: 100%; max-width: 420px; }
+      /* Wide desktop: stretch the leaderboard tier cards across the
+         full container (they otherwise cluster on the left) and give
+         the address search more room. Below 1200px nothing changes,
+         so the mobile layout is untouched. */
+      @media (min-width: 1200px) {
+        .lb-tierstat { flex: 1 1 0; }
+        .lb-tools input { max-width: 560px; }
+      }
       .lb-table { margin-top: 14px; border: 1px solid var(--ink-18); border-radius: 10px; overflow: hidden; }
       .lb-row { display: grid; grid-template-columns: 64px 1fr 110px 130px; gap: 10px; align-items: center; padding: 9px 14px; border-top: 1px solid var(--ink-10); font-size: 14px; }
       .lb-row:first-child { border-top: none; }
