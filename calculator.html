@@ -14,7 +14,7 @@
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#EFEEE9" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1D06" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230B0B0B'/%3E%3Cpath transform='translate(15 15) scale(0.7)' fill='%23C0FE37' d='M27.6 9.9L72.7 10L86.1 32.6L96 49.3L92.7 55.9L81.8 75.4L74.2 88.5L71.9 90.2L27.9 90.2L30.1 85L37.7 71.3L50 50.1L4.3 50L22.9 16.4L25.8 11.5Z'/%3E%3C/svg%3E" />
-    <title>Loop Calculator — $rkuSOL Staking · Raiku Public Dashboard</title>
+    <title>Calculator &amp; Guide — $rkuSOL Staking · Raiku Public Dashboard</title>
     <script defer src="/_vercel/insights/script.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/geist@latest/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/geist-mono@latest/index.css" />
@@ -108,12 +108,8 @@
           <li><a href="index.html#top" data-i18n="navStats">Stats</a></li>
           <li><a href="index.html#walletH" data-i18n="navWallet">Check wallet</a></li>
           <li><a href="leaderboard.html#lbH" data-i18n="navLeaderboard">Leaderboard</a></li>
-          <li><a href="activity.html#chartH" data-i18n="navChart">Chart</a></li>
-          <li><a href="activity.html#stakesH" data-i18n="navStakes">Latest stakes</a></li>
-          <li><a href="activity.html#valH" data-i18n="navValidator">Validator blocks</a></li>
-          <li><a href="calculator.html#loopH" data-i18n="navLoop">Loop calculator</a></li>
-          <li><a href="guide.html#aboutH" data-i18n="navYield">Yield</a></li>
-          <li><a href="guide.html#howH" data-i18n="navHow">How to stake</a></li>
+          <li><a href="activity.html#chartH" data-i18n="navActivity">Activity</a></li>
+          <li><a href="calculator.html#loopH" data-i18n="navLoop">Calculator &amp; Guide</a></li>
         </ul>
       </nav>
 
@@ -175,7 +171,81 @@
         <p class="feed-status" data-i18n="loopNote">Defaults: staking APY is the Sanctum snapshot shown above; borrow APY loads live from Kamino's main SOL market and stays editable. Leverage multiplies losses as well as gains and can be liquidated if $rkuSOL depegs or rates move.</p>
       </section>
 
-      <footer>
+      <section aria-labelledby="aboutH">
+        <div class="sec-head">
+          <h2 id="aboutH" data-i18n="aboutTitle">Where the yield comes from</h2>
+          <span class="mono" data-i18n="aboutTag"><span class="tk">$rkuSOL</span> · Earnings</span>
+        </div>
+        <p class="sec-intro" data-i18n="aboutIntro">A conventional liquid staking token earns from inflation rewards and, at best, MEV. $rkuSOL stacks a third source on top: the revenue of Raiku's blockspace coordination auctions.</p>
+        <div class="earn">
+          <div class="earn-row">
+            <span class="num">01</span>
+            <h3 data-i18n="earn1T">Staking rewards</h3>
+            <p data-i18n="earn1B">SOL staked with Raiku's validator earns Solana's network inflation rewards. The validator charges 0% commission and 0% MEV commission, so rewards pass through to stakers in full.</p>
+          </div>
+          <div class="earn-row">
+            <span class="num">02</span>
+            <h3 data-i18n="earn2T">MEV</h3>
+            <p data-i18n="earn2B">Maximal extractable value captured by the validator while producing blocks is shared with the pool, lifting the $rkuSOL exchange rate over time.</p>
+          </div>
+          <div class="earn-row">
+            <span class="num">03</span>
+            <h3 data-i18n="earn3T">Auction revenue</h3>
+            <p data-i18n="earn3B">Raiku sells guaranteed blockspace through Ahead-of-Time (AOT) and Just-in-Time (JIT) auctions to trading firms that need certain inclusion. That coordination revenue flows back to $rkuSOL holders — a first for a Solana LST.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="howH">
+        <div class="sec-head">
+          <h2 id="howH" data-i18n="howTitle">Stake in three steps</h2>
+          <span class="mono" data-i18n="howTag">stake.raiku.com</span>
+        </div>
+        <ol class="steps">
+          <li><span class="n">01</span><span data-i18n="step1">Open stake.raiku.com and connect a Solana wallet such as Phantom or Solflare.</span></li>
+          <li><span class="n">02</span><span data-i18n="step2">Enter the amount of SOL to stake and confirm. You receive $rkuSOL in return, at the day's exchange rate.</span></li>
+          <li><span class="n">03</span><span data-i18n="step3">Hold $rkuSOL to earn, use it across Solana DeFi, or unstake back to SOL at any time from the same page.</span></li>
+        </ol>
+        <a class="cta" href="https://stake.raiku.com/" target="_blank" rel="noopener"><span data-i18n="stakeBtn">Stake at stake.raiku.com</span><span aria-hidden="true">→</span></a>
+      </section>
+
+      <div class="sources">
+        <h2 data-i18n="sourcesTitle">Sources</h2>
+        <ul>
+          <li>
+            <span class="sname">DefiLlama</span>
+            <a href="https://defillama.com/protocol/raiku-staked-sol" target="_blank" rel="noopener">defillama.com/protocol/raiku-staked-sol</a>
+            <span class="sdesc" data-i18n="srcLlama">TVL today and the full daily TVL history, including the all-time high.</span>
+          </li>
+          <li>
+            <span class="sname">Phantom</span>
+            <a href="https://phantom.com/tokens/solana/rkubjTrZYioRSeXwDnhwGQzvW3qkcin72JSxUt3WMVp" target="_blank" rel="noopener">phantom.com/tokens/solana/rkubj…WMVp</a>
+            <span class="sdesc" data-i18n="srcPhantom">Holder count and circulating supply of the $rkuSOL mint.</span>
+          </li>
+          <li>
+            <span class="sname">Sanctum</span>
+            <span class="mono" style="font-size:13px">app.sanctum.so</span>
+            <span class="sdesc" data-i18n="srcSanctum">Realised APY for $rkuSOL over the last 10 epochs.</span>
+          </li>
+          <li>
+            <span class="sname">Raiku</span>
+            <a href="https://stake.raiku.com/" target="_blank" rel="noopener">stake.raiku.com</a>
+            <span class="sdesc" data-i18n="srcRaiku">Raiku's official staking page — total SOL staked and the live exchange rate.</span>
+          </li>
+          <li>
+            <span class="sname">Solana Compass</span>
+            <a href="https://solanacompass.com/validators/AVD61fbwxDGuLGCanPWQPxRjdqYk3icssz5u7JH8kbta" target="_blank" rel="noopener">solanacompass.com/validators/AVD6…kbta</a>
+            <span class="sdesc" data-i18n="srcCompass">Validator profile: commission, uptime and performance.</span>
+          </li>
+          <li>
+            <span class="sname" data-i18n="srcBrandName">Brand</span>
+            <a href="https://raiku.com/brand-assets" target="_blank" rel="noopener">raiku.com/brand-assets</a>
+            <span class="sdesc" data-i18n="srcBrand">This page's colours and type follow Raiku's official brand kit: Paper, Ink and Geist.</span>
+          </li>
+        </ul>
+      </div>
+
+<footer>
         <span data-i18n="footerLeft">Community-made website — not official, not affiliated with Raiku.</span>
         <span class="foot-owner">© 2026 Aditya Dharma
           <a href="mailto:adityadh12@gmail.com" title="adityadh12@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>adityadh12@gmail.com</a>
