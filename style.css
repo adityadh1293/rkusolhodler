@@ -84,6 +84,12 @@
         letter-spacing: 0.04em;
       }
       .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px 64px; }
+      /* Wide desktop screens: widen the container so the content
+         fills the screen more elegantly instead of floating in a
+         narrow column. Applies only at >=1200px — tablet and
+         phone layouts are untouched. */
+      @media (min-width: 1200px) { .wrap { max-width: 1240px; } }
+      @media (min-width: 1700px) { .wrap { max-width: 1360px; } }
       html { scroll-behavior: smooth; }
       @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
       section, header.hero { scroll-margin-top: 66px; }
